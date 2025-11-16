@@ -1,0 +1,7 @@
+{
+  "name": "Tournament Manager",
+  "description": "A web application for administrators to set up tournaments, manage players, generate fixtures, and track scores. Players can view published tournament details.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
