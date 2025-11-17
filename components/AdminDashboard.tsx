@@ -59,15 +59,6 @@ const AdminDashboard: React.FC<AdminDashboardProps> = ({ tournamentData, setTour
       {/* Publish Tournament Section */}
       <div className="bg-gray-800 p-6 rounded-lg shadow-lg border border-purple-600 mb-8 sticky bottom-4 z-40">
         <h2 className="text-2xl font-bold text-purple-400 mb-4">Publish Tournament</h2>
-        {publishing && (
-            <div className="flex items-center justify-center space-x-3 mb-4 p-3 bg-blue-800 text-blue-100 rounded-md animate-pulse">
-                <svg className="animate-spin h-5 w-5 text-blue-100" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                    <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
-                    <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-                </svg>
-                <p className="font-semibold">Publishing tournament, please wait...</p>
-            </div>
-        )}
         <div className="relative inline-block w-full">
             <button
                 onClick={handlePublishTournament}
