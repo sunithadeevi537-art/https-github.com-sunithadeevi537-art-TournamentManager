@@ -57,7 +57,7 @@ const App: React.FC = () => {
       <AppHeader isAdmin={isAdmin} onLogout={handleLogout} tournamentData={tournamentData} />
       <main className="min-h-[calc(100vh-8rem)] pb-10">
         <Routes>
-          <Route path="/" element={<PlayerView tournamentData={tournamentData} />} />
+          <Route path="/" element={<PlayerView key={tournamentData.isPublished ? 'published' : 'draft'} tournamentData={tournamentData} />} />
           <Route path="/login" element={<AdminLogin onLogin={handleLogin} />} />
           <Route
             path="/admin"
